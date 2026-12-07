@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dovafy-funding-radar": {
+      "command": "npx",
+      "args": ["-y", "funding-radar-mcp"]
+    }
+  }
+}
