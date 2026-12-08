@@ -18,6 +18,7 @@ Raw APR tables routinely highlight traps that lose money on entry fees, cross-bo
 | **SOL** | Short Hyperliquid / Long Gate.io | +9.46% | -0.19% | -0.0078% (adverse) | **183.1h (>7.6d)** | +7.15% | Slow recovery trap |
 
 - Live 7-venue terminal & Top 20 7-day stability charts: [https://funding.dovafy.com/rates](https://funding.dovafy.com/rates)
+- Free twice-daily Telegram live alerts channel: [https://t.me/DovafyFundingRadar](https://t.me/DovafyFundingRadar)
 - Interactive zero-script break-even calculator: [https://funding.dovafy.com/lookup](https://funding.dovafy.com/lookup)
 - Methodology & break-even formulas: [https://funding.dovafy.com/guides/how-to-calculate-funding-rate-break-even](https://funding.dovafy.com/guides/how-to-calculate-funding-rate-break-even)
 
@@ -90,6 +91,7 @@ EVM_PRIVATE_KEY="0x..." node x402_scanner.mjs
 ## Useful Links
 
 - Live Terminal: [https://funding.dovafy.com](https://funding.dovafy.com)
+- Free Telegram Broadcast Channel: [https://t.me/DovafyFundingRadar](https://t.me/DovafyFundingRadar)
 - RapidAPI Plans ($0 / $19 / $49 / $129): [https://rapidapi.com/musicton/api/fundingradar](https://rapidapi.com/musicton/api/fundingradar)
 - Apify Store No-Code Actor: [https://apify.com/dovafy/funding-radar-arb](https://apify.com/dovafy/funding-radar-arb)
 - OpenAPI 3.0 Spec: [https://funding.dovafy.com/openapi.json](https://funding.dovafy.com/openapi.json)
